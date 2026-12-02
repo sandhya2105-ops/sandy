@@ -1,0 +1,361 @@
+
+/* === GENERAL SETTINGS === */
+
+:root {
+    --theme-color: #f59e0b;
+    --background-color: #090d16;
+    --card-color: #111827;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--background-color);
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* === NAVBAR === */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: var(--card-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263244;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--theme-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--theme-color);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* === HERO SECTION === */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.badge {
+    display: inline-block;
+    color: var(--theme-color);
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid var(--theme-color);
+    padding: 7px 16px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 65px);
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: var(--theme-color);
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.bio {
+    color: #94a3b8;
+    max-width: 600px;
+    font-size: 17px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* === BUTTONS === */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid var(--theme-color);
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--theme-color);
+    color: #090d16;
+}
+
+.secondary {
+    color: var(--theme-color);
+    background: transparent;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+/* === COMMON SECTIONS === */
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.section-title span {
+    color: var(--theme-color);
+}
+
+.section-subtitle {
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+/* === SKILLS === */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.skill-card {
+    background: var(--card-color);
+    border: 1px solid #263244;
+    padding: 18px 28px;
+    border-radius: 12px;
+    color: #e2e8f0;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--theme-color);
+    transform: translateY(-5px);
+}
+
+/* === PROJECTS === */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--card-color);
+    padding: 30px;
+    border: 1px solid #263244;
+    border-radius: 14px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--theme-color);
+}
+
+.project-card h3 {
+    color: var(--theme-color);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #94a3b8;
+}
+
+/* === HOBBIES === */
+
+.hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.hobby-card {
+    background: var(--card-color);
+    border: 1px solid #263244;
+    border-radius: 12px;
+    padding: 25px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.hobby-card:hover {
+    border-color: var(--theme-color);
+    transform: translateY(-5px);
+}
+
+.add-hobby-box {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.add-hobby-box input {
+    padding: 13px 16px;
+    width: 260px;
+    background: var(--card-color);
+    color: white;
+    border: 1px solid #263244;
+    border-radius: 8px;
+    outline: none;
+}
+
+.add-hobby-box input:focus {
+    border-color: var(--theme-color);
+}
+
+/* === FOOTER === */
+
+footer {
+    background: var(--card-color);
+    padding: 35px 10%;
+    text-align: center;
+    border-top: 1px solid #263244;
+}
+
+footer span {
+    color: var(--theme-color);
+}
+
+.social-links {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-links a {
+    color: var(--theme-color);
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* === MOBILE RESPONSIVENESS === */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: var(--card-color);
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        padding: 70px 7%;
+        min-height: 75vh;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .projects-container,
+    .hobbies-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 768px) {
+    .hobbies-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

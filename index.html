@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">My<span>Portfolio.</span></div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#hobbies">Hobbies</a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+
+    <!-- Hero / About Section -->
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <p class="badge" id="branch"></p>
+
+            <h1>Hello, I'm <span id="name"></span></h1>
+
+            <h2>Aspiring Developer & Tech Enthusiast</h2>
+
+            <p class="bio" id="bio"></p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="#hobbies" class="btn secondary">My Hobbies</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Skills & <span>Tools</span></h2>
+        <p class="section-subtitle">Technologies I'm learning and exploring</p>
+
+        <div class="skills-container" id="skillsContainer"></div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+        <p class="section-subtitle">Some things I've built and explored</p>
+
+        <div class="projects-container" id="projectsContainer"></div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section">
+        <h2 class="section-title">Hobbies & <span>Interests</span></h2>
+        <p class="section-subtitle">Things I enjoy outside academics</p>
+
+        <div class="hobbies-container" id="hobbiesContainer"></div>
+
+        <div class="add-hobby-box">
+            <input
+                type="text"
+                id="hobbyInput"
+                placeholder="Example: 🎸 Guitar"
+            >
+            <button class="btn primary" id="addHobbyBtn">
+                + Add Hobby
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built by <span id="footerName"></span></p>
+
+        <div class="social-links">
+            <a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <p class="copyright">© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
